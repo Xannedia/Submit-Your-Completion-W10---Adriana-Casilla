@@ -5,3 +5,5 @@
 
 ### Jay Hunter: Completed Task 2 and collaborated on task 1 and 3
 ### Adriana Casilla: Completed task 1 and 3, recorded video.
+
+https://www.youtube.com/watch?v=SSZedp6XBhE
